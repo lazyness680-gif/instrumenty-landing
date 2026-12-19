@@ -40,7 +40,9 @@
 
 Демонстрация — как страница выглядит при пролистывании сверху вниз:
 
-<video src="https://lazyness680-gif.github.io/instrumenty-landing/docs/demo.mp4" width="720" controls muted playsinline></video>
+<video src="https://github.com/user-attachments/assets/e6029f2d-a3e9-4af4-8cda-dfb2f0d52473" width="720" controls muted playsinline></video>
+
+https://github.com/user-attachments/assets/e6029f2d-a3e9-4af4-8cda-dfb2f0d52473
 
 [▶ Скачать видео (demo.mp4, 6.2 МБ)](docs/demo.mp4)
 
